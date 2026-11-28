@@ -400,6 +400,10 @@ ol { margin: 0; padding: 0; list-style: none; }
 .process b { display: block; font-size: 19px; }
 .process span { display: block; margin-top: 4px; font-size: 15px; opacity: .88; }
 .map-slot { border: 2px dashed var(--line); border-radius: var(--r-md); min-height: 260px; display: grid; place-items: center; text-align: center; color: var(--text-soft); padding: 24px; }
+.map-figure { margin: 0; }
+.map-figure img { width: 100%; border-radius: var(--r-md); border: 1px solid var(--line); }
+.map-figure figcaption { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--text-soft); }
+.map-figure figcaption b { color: var(--text); }
 
 /* ---------- 푸터 ---------- */
 .site-footer { background: var(--brown-deep); color: rgba(255, 236, 227, 0.82); padding: 72px 0 40px; font-size: 15px; }
