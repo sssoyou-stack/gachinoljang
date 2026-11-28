@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 56" role="img" aria-label="가치놀장 돗자리">
+  <g stroke="#49261E" stroke-width="4" stroke-linecap="round">
+    <line x1="4" y1="12" x2="20" y2="19"/>
+    <line x1="3" y1="28" x2="20" y2="28"/>
+    <line x1="4" y1="44" x2="20" y2="37"/>
+    <line x1="204" y1="17" x2="220" y2="10"/>
+    <line x1="204" y1="27" x2="221" y2="27"/>
+    <line x1="204" y1="37" x2="220" y2="43"/>
+  </g>
+  <path d="M20 16 C72 7 126 23 204 13 L204 40 C134 49 72 33 20 42 Z" fill="#FA4E02" stroke="#49261E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M31 29 C82 21 132 35 194 26" fill="none" stroke="#CCE9FA" stroke-width="3.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+</svg>

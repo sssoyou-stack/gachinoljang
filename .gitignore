@@ -1,0 +1,22 @@
+# 비밀 정보
+.env
+.env.local
+*recovery-key*
+
+# 고객 데이터
+data/
+*.xlsx
+*.csv
+
+# 원본·임시 파일
+originals/
+*.mp4
+*.zip
+*.exe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 도구 폴더
+node_modules/
+.vercel/
