@@ -27,7 +27,7 @@
       <a href="works.html">실적</a>
       <a href="contact.html" aria-current="page">문의</a>
     </nav>
-    <a class="btn btn-cta header-cta" href="#contact-methods">프로젝트 상담 신청</a>
+    <a class="btn btn-cta header-cta" href="#inquiry">프로젝트 상담 신청</a>
   </div>
 </header>
 
@@ -52,18 +52,54 @@
         </dl>
       </div>
 
-      <aside class="check-card has-peek">
+      <!-- 빠른 문의: 적은 내용을 복사한 뒤 카카오톡 상담방을 엽니다. 상담방 주소는 data-kakao에 넣습니다 -->
+      <form id="inquiry" class="check-card has-peek inquiry" data-kakao="" novalidate>
         <span class="kk-peek" aria-hidden="true"><span class="kkachi kk-peeker"><img src="images/character/kkachi-shy.png" alt="" width="225" height="449"></span></span>
-        <h2>상담 전에 이것만 알려 주세요</h2>
-        <ul>
-          <li>사업을 진행할 지역</li>
-          <li>필요한 판 — 축제, 공간, 상품, 관광, 교육, 홍보 중 무엇인지</li>
-          <li>희망 일정 (행사일, 사업 기간)</li>
-          <li>예산 규모와 재원 (국비·지방비·자체 예산)</li>
-          <li>담당자 성함과 연락처</li>
-        </ul>
-        <a class="btn btn-line" href="files/gachinoljang-portfolio.pdf" download>포트폴리오 받기 (PDF)</a>
-      </aside>
+        <h2>카카오톡으로 빠른 문의</h2>
+        <p class="inquiry-intro">아는 만큼만 적어 주세요. <b>*</b> 표시만 꼭 필요해요.</p>
+
+        <label class="field">
+          <span>성함·소속 <b>*</b></span>
+          <input name="name" type="text" autocomplete="name" placeholder="예: 홍길동 / ○○군청 문화관광과" required>
+        </label>
+        <label class="field">
+          <span>연락처 <b>*</b></span>
+          <input name="contact" type="tel" autocomplete="tel" placeholder="예: 010-1234-5678" required>
+        </label>
+        <label class="field">
+          <span>사업 지역</span>
+          <input name="region" type="text" placeholder="예: 보령시 ○○면">
+        </label>
+        <fieldset class="field">
+          <legend>필요한 판 <small>(여러 개 골라도 돼요)</small></legend>
+          <div class="chips">
+            <label><input type="checkbox" name="pan" value="축제·행사"><span>축제·행사</span></label>
+            <label><input type="checkbox" name="pan" value="공간"><span>공간</span></label>
+            <label><input type="checkbox" name="pan" value="상품"><span>상품</span></label>
+            <label><input type="checkbox" name="pan" value="관광"><span>관광</span></label>
+            <label><input type="checkbox" name="pan" value="교육"><span>교육</span></label>
+            <label><input type="checkbox" name="pan" value="홍보"><span>홍보</span></label>
+            <label><input type="checkbox" name="pan" value="아직 모르겠어요"><span>아직 모르겠어요</span></label>
+          </div>
+        </fieldset>
+        <label class="field">
+          <span>희망 일정</span>
+          <input name="schedule" type="text" placeholder="예: 2027년 5월 행사 / 3~10월 사업">
+        </label>
+        <label class="field">
+          <span>예산 규모·재원</span>
+          <input name="budget" type="text" placeholder="예: 3천만 원 내외, 국비·지방비">
+        </label>
+        <label class="field">
+          <span>하고 싶은 이야기</span>
+          <textarea name="message" rows="3" placeholder="궁금한 점이나 지금 상황을 편하게 적어 주세요"></textarea>
+        </label>
+
+        <button class="btn btn-cta" type="submit">카카오톡으로 문의 보내기</button>
+        <p class="inquiry-note">버튼을 누르면 적은 내용이 복사되고 카카오톡 상담방이 열려요. 대화창에 <b>붙여넣기</b>만 하면 끝! 적은 내용은 홈페이지에 저장되지 않습니다.</p>
+        <p class="inquiry-status" role="status" aria-live="polite"></p>
+        <textarea class="inquiry-copy" readonly hidden aria-label="복사할 문의 내용"></textarea>
+      </form>
     </div>
   </section>
 
@@ -131,8 +167,7 @@
 </footer>
 
 <div class="mobile-bar">
-  <a class="btn btn-cta" href="#contact-methods">프로젝트 상담 신청</a>
-  <a class="btn btn-line" href="files/gachinoljang-portfolio.pdf" download>포트폴리오</a>
+  <a class="btn btn-cta" href="#inquiry">카카오톡으로 문의하기</a>
 </div>
 
 <script src="script.js"></script>

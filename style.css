@@ -357,9 +357,43 @@ ol { margin: 0; padding: 0; list-style: none; }
 .contact-table dd { margin: 2px 0 0; color: var(--text-soft); }
 .check-card { background: var(--paper); border-radius: var(--r-md); padding: 36px; border: 1px solid var(--line); }
 .check-card h2 { font-size: 26px; margin-bottom: 20px; }
-.check-card li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-.check-card li::before { content: ""; width: 20px; height: 20px; border-radius: 6px; border: 2px solid var(--brown); margin-top: 4px; }
 .check-card .btn { margin-top: 28px; width: 100%; }
+/* 빠른 문의 폼 */
+.inquiry { scroll-margin-top: 120px; }
+.inquiry h2 { margin-bottom: 6px; }
+.inquiry-intro { color: var(--text-soft); margin-bottom: 8px; }
+.inquiry b { color: var(--tangelo-deep); }
+.field { display: block; margin: 0; padding: 14px 0 0; border: 0; min-width: 0; }
+.field > span, .field legend { display: block; padding: 0; margin-bottom: 6px; font-weight: 800; font-size: 16px; }
+.field legend { float: left; width: 100%; } /* 기본 legend 위치 때문에 생기는 들쭉날쭉한 간격 없애기 */
+.field legend small { font-weight: 500; color: var(--text-soft); }
+.field input, .field textarea {
+  width: 100%; padding: 12px 14px;
+  font: inherit; font-size: 17px; color: var(--text);
+  background: #fff; border: 1.5px solid var(--line); border-radius: var(--r-sm);
+}
+.field textarea { resize: vertical; min-height: 88px; }
+.field input::placeholder, .field textarea::placeholder { color: #b39488; }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--tangelo); box-shadow: 0 0 0 3px rgba(250, 78, 2, .15); }
+.field input[aria-invalid="true"] { border-color: var(--tangelo); background: #fff3ec; }
+.chips { clear: both; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips label { position: relative; cursor: pointer; }
+.chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chips span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: #fff; font-size: 16px; font-weight: 600;
+  transition: background-color .15s, color .15s, border-color .15s;
+}
+.chips label:hover span { border-color: var(--brown); }
+.chips input:checked + span { background: var(--brown); border-color: var(--brown); color: var(--seashell); }
+.chips input:checked + span::before { content: "✓ "; }
+.chips input:focus-visible + span { outline: 3px solid var(--tangelo); outline-offset: 2px; }
+.inquiry .btn { font-family: inherit; cursor: pointer; }
+.inquiry-note { margin-top: 12px; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+.inquiry-note b { color: inherit; }
+.inquiry-status { margin-top: 10px; font-weight: 700; color: var(--tangelo-deep); }
+.inquiry-status:empty { display: none; }
+.inquiry-copy { width: 100%; min-height: 240px; margin-top: 10px; padding: 12px; font: inherit; font-size: 15px; border: 1.5px dashed var(--tangelo); border-radius: var(--r-sm); background: #fff; }
 .process { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: p; }
 .process li { counter-increment: p; background: rgba(255,255,255,.14); border-radius: var(--r-md); padding: 24px; }
 .process li::before { content: counter(p); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--seashell); color: var(--brown-deep); font-weight: 900; margin-bottom: 14px; }
